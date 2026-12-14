@@ -1,0 +1,12 @@
+                                                   The Jenner System               20:37 Monday, December 14, 2026     1
+
+                                                   The FREQ Procedure
+
+                                                   Cholesterol status
+
+                                                                    Cumulative    Cumulative
+                            Chol_Status    Frequency     Percent     Frequency      Percent
+                            ----------------------------------------------------------------
+                            Borderline            9       18.00             9        18.00
+                            Desirable            24       48.00            33        66.00
+                            High                 17       34.00            50       100.00
