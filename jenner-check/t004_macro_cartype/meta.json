@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_macro_cartype",
+  "source_file": "Macro_Variable.sas",
+  "source_blob_sha": "c296645685ad621b3bd5bd0ea515b3c670058eaa",
+  "source_commit": "f7f19f41f178a14e583fd6a1bc5a2f50262a08e7",
+  "notes": "lines 1-30 (CarType macro variable with sashelp.cars), unmodified"
+}

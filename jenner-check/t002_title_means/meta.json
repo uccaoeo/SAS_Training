@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_title_means",
+  "source_file": "Title_and_Footnotes.sas",
+  "source_blob_sha": "9c474afbe05d0570766bf0b52692dd68010d4997",
+  "source_commit": "f7f19f41f178a14e583fd6a1bc5a2f50262a08e7",
+  "notes": "lines 8-13 (PROC MEANS on sashelp.heart), unmodified"
+}

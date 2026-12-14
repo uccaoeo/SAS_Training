@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_label_cars",
+  "source_file": "Label_and_Proc_Sort.sas",
+  "source_blob_sha": "b8aacb1ecad6dff8155a5464d74ee6d7fea9d284",
+  "source_commit": "f7f19f41f178a14e583fd6a1bc5a2f50262a08e7",
+  "notes": "lines 24-41 (class activity: cars_update, PROC MEANS, PROC PRINT with labels), unmodified"
+}
